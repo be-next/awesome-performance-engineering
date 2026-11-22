@@ -140,7 +140,7 @@ Indicators: ⭐ Category reference · 🟢 Active · 🔵 Cloud-native · 🟠 C
 - [Lightstep / ServiceNow Cloud Observability](https://www.servicenow.com/products/observability.html) - 🟠 OpenTelemetry-native observability platform, now part of ServiceNow.
 - [Sematext](https://sematext.com/) - 🟢🟠 SaaS observability platform with OpenTelemetry-native support and topology discovery.
 - [OpenObserve](https://github.com/openobserve/openobserve) - 🟢🔵🚀 Rust-based all-in-one observability platform for logs, metrics, and traces with object-storage-first design.
-- [HyperDX](https://github.com/hyperdxio/hyperdx) - 🟢🔵 Open-source observability platform unifying logs, metrics, traces, and session replay on ClickHouse, developed as part of ClickStack.
+- [ClickStack](https://github.com/ClickHouse/ClickStack) - 🟢🔵 Open-source observability platform unifying logs, metrics, traces, and session replay on ClickHouse, formerly released as HyperDX.
 - [Axiom](https://axiom.co/) - 🟠 Telemetry data platform for logs and events with OpenTelemetry-native ingestion and usage-based pricing.
 - [Gigapipe](https://github.com/metrico/gigapipe) - 🟢🔵🟠 ClickHouse-backed observability warehouse for logs, metrics, traces, and profiles, serving the same stored data over LogQL, PromQL, TraceQL, and FlameQL so existing Grafana dashboards work unmodified.
 
