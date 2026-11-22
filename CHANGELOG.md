@@ -2,6 +2,18 @@
 
 Notable changes to this list are documented in this file, grouped by date — the list is continuously curated rather than versioned. Format inspired by [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## 2026-11-22
+
+### Removed
+
+- Odigos (Profiling & Continuous Performance Analysis) — the `odigos-io/odigos` repository returns 404 and no longer appears among the organization's public repositories, while its satellite repositories stay active and the site still links to the dead URL. The documentation has moved behind authentication: `docs.odigos.io` answers 401, including the quickstart path the site itself links to. The tool can no longer be evaluated from public sources, which the guidelines require.
+
+### Changed
+
+- Renamed HyperDX to ClickStack (Observability Platforms (Integrated)) — the repository was transferred from `hyperdxio/hyperdx` to `ClickHouse/ClickStack`, which is now the project's name. Still open source (MIT), 10k stars, pushed the day before this change. The former name is kept in the description for recognition.
+- Updated four entries whose URL had become a permanent redirect: MockServer (`mock-server/mockserver` to `mockserver-monorepo`), Pyrra (`pyrra-dev` to `prometheus-community`, now noted in the description), HolmesGPT (`robusta-dev` to the project's own `HolmesGPT` organization), and Grafana Synthetic Monitoring (documentation moved under `observe-and-act`).
+- Excluded `https://www.debugbear.com/` from link checking, under its own entry stating the actual cause: an intermittent TLS handshake failure, not the connection reset documented by the neighbouring group. The site answers 200 on a direct check, so the entry itself is unchanged.
+
 ## 2026-10-07
 
 ### Added
