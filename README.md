@@ -177,19 +177,19 @@ Indicators: ⭐ Category reference · 🟢 Active · 🔵 Cloud-native · 🟠 C
 
 - [Coroot](https://github.com/coroot/coroot) - 🟢🔵 Open-source eBPF-powered observability with automated service map discovery.
 - [K8sGPT](https://github.com/k8sgpt-ai/k8sgpt) - 🟢🔵 CNCF sandbox tool scanning Kubernetes clusters and explaining detected issues in plain language through LLM backends.
-- [HolmesGPT](https://github.com/robusta-dev/holmesgpt) - 🟢🔵 CNCF sandbox AI agent investigating alerts and performing root-cause analysis from observability data.
+- [HolmesGPT](https://github.com/HolmesGPT/holmesgpt) - 🟢🔵 CNCF sandbox AI agent investigating alerts and performing root-cause analysis from observability data.
 
 ### SLO Management
 
 - [Sloth](https://github.com/slok/sloth) - 🟢🔵 SLO generation for Prometheus with YAML definitions and multi-window multi-burn-rate alerts.
-- [Pyrra](https://github.com/pyrra-dev/pyrra) - 🟢🔵 Kubernetes-native SLO management generating Prometheus recording rules and alerts.
+- [Pyrra](https://github.com/prometheus-community/pyrra) - 🟢🔵 Kubernetes-native SLO management generating Prometheus recording rules and alerts, maintained under the Prometheus community organization.
 - [OpenSLO](https://github.com/OpenSLO/OpenSLO) - 🟢 Open, vendor-neutral specification for defining SLOs as code.
 - [Nobl9](https://www.nobl9.com/) - 🟠 Enterprise SLO platform with unified tracking and error budget management.
 
 ### Synthetic Monitoring
 
 - [Checkly](https://github.com/checkly/checkly-cli) - 🟢🔵 Monitoring as code for APIs and browsers with Playwright-based synthetic checks.
-- [Grafana Synthetic Monitoring](https://grafana.com/docs/grafana-cloud/testing/synthetic-monitoring/) - 🟢🔵 Probe-based multi-location synthetic monitoring integrated into Grafana Cloud.
+- [Grafana Synthetic Monitoring](https://grafana.com/docs/grafana-cloud/observe-and-act/testing/synthetic-monitoring/) - 🟢🔵 Probe-based multi-location synthetic monitoring integrated into Grafana Cloud.
 - [Uptime Kuma](https://github.com/louislam/uptime-kuma) - ⭐🟢 Self-hosted monitoring tool with HTTP, TCP, DNS, and keyword checks.
 - [Gatus](https://github.com/TwiN/gatus) - 🟢 Self-hosted health dashboard with HTTP, TCP, ICMP, and DNS checks defined as code and multi-channel alerting.
 
@@ -267,7 +267,7 @@ Indicators: ⭐ Category reference · 🟢 Active · 🔵 Cloud-native · 🟠 C
 - [WireMock](https://github.com/wiremock/wiremock) - ⭐🟢🔵 HTTP mock server with request matching, stateful behavior, response templating, and fault injection.
 - [Mountebank](https://github.com/mountebank-testing/mountebank) - 🟢 Multi-protocol service virtualization supporting HTTP, HTTPS, TCP, and SMTP.
 - [Hoverfly](https://github.com/SpectoLabs/hoverfly) - 🟢🔵 Lightweight service virtualization with capture-and-replay mode for API simulation.
-- [MockServer](https://github.com/mock-server/mockserver) - 🟢 HTTP/HTTPS mock server with expectation-based matching and callback actions.
+- [MockServer](https://github.com/mock-server/mockserver-monorepo) - 🟢 HTTP/HTTPS mock server with expectation-based matching and callback actions.
 - [Microcks](https://github.com/microcks/microcks) - 🟢🔵 Kubernetes-native API mocking and testing importing OpenAPI, AsyncAPI, gRPC, and GraphQL contracts.
 
 ### Synthetic Data Generation
