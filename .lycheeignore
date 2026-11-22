@@ -25,3 +25,6 @@ https://netflixtechblog.com/
 
 # HTTP/2 protocol error — server does not support HTTP/2 properly
 https://www.tricentis.com/
+
+# Intermittent TLS handshake failure on scheduled runs
+https://www.debugbear.com/
