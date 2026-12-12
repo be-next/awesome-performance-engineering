@@ -137,7 +137,6 @@ Indicators: ⭐ Category reference · 🟢 Active · 🔵 Cloud-native · 🟠 C
 - [Instana (IBM)](https://www.ibm.com/products/instana) - 🟠 Automatic infrastructure and application discovery with real-time observability.
 - [AppDynamics (Splunk/Cisco)](https://www.splunk.com/en_us/products/splunk-appdynamics.html) - 🟠 Enterprise APM with business transaction monitoring and code-level diagnostics.
 - [Chronosphere](https://chronosphere.io/) - 🟠 Cloud-native observability platform focused on metrics at scale with cost control.
-- [Lightstep / ServiceNow Cloud Observability](https://www.servicenow.com/products/observability.html) - 🟠 OpenTelemetry-native observability platform, now part of ServiceNow.
 - [Sematext](https://sematext.com/) - 🟢🟠 SaaS observability platform with OpenTelemetry-native support and topology discovery.
 - [OpenObserve](https://github.com/openobserve/openobserve) - 🟢🔵🚀 Rust-based all-in-one observability platform for logs, metrics, and traces with object-storage-first design.
 - [ClickStack](https://github.com/ClickHouse/ClickStack) - 🟢🔵 Open-source observability platform unifying logs, metrics, traces, and session replay on ClickHouse, formerly released as HyperDX.
