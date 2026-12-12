@@ -2,6 +2,35 @@
 
 Notable changes to this list are documented in this file, grouped by date — the list is continuously curated rather than versioned. Format inspired by [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## 2026-12-12
+
+Full review of the list: every GitHub-hosted entry was checked against the API (archived flag, repository transfer, last commit on the default branch) and every other URL was requested directly. No repository is archived or has moved since the November maintenance.
+
+### Added
+
+- LLM Inference Benchmarking, a new section under Performance Testing — load testing of model servers measures quantities the existing sections have no home for (time to first token, inter-token latency, token throughput), and three maintained tools now cover it: GuideLLM (vLLM project, 101 contributors), AIPerf (NVIDIA, successor to GenAI-Perf) and Inference Perf (Kubernetes Serving working group).
+- OpenTelemetry eBPF Profiler (Profiling & Continuous Performance Analysis) — the whole-system profiler donated to OpenTelemetry by Elastic, distributed as a Collector receiver and implementing the OpenTelemetry profiles signal.
+- Grafana MCP Server (AI-Augmented Observability) — official Grafana Labs server exposing dashboards, data source queries, alerts and incidents to AI assistants; 179 contributors, releases several times a month.
+- Chrome DevTools MCP (Browser & Frontend Performance) — maintained by the Chrome DevTools team; gives coding agents access to performance traces, network and console of a live browser.
+- VectorDBBench (Database Performance Testing & Benchmarking) — benchmark for vector databases with clients for many engines. The description states that Zilliz, a vendor in the category, maintains it.
+- kube-burner (System & Infrastructure Benchmarking) — Kubernetes performance and scale test orchestration, CNCF sandbox since December 2023.
+- Krkn (Chaos Engineering & Fault Injection) — Kubernetes chaos and resiliency testing, CNCF sandbox since December 2023.
+- Apache Otava (Results Analysis & Reporting) — change-point detection for performance results, in the Apache incubator; continues the Hunter project.
+
+### Removed
+
+- Lightstep / ServiceNow Cloud Observability (Observability Platforms (Integrated)) — the product reached end of life on 2026-03-01 and ServiceNow announced no equivalent replacement.
+
+### Changed
+
+- Chronosphere — description now states that the company is part of Palo Alto Networks; the acquisition closed on 2026-01-29 and the product is still sold under its own name.
+- Renamed VividCortex / SolarWinds DPM to SolarWinds Database Observability — the linked page now presents the capability under that name inside SolarWinds Observability; the former names are kept in the description for recognition.
+- Chaos Monkey — stated the reason for keeping it, as the guidelines require after two years of inactivity: the last commit on the default branch dates from 2024-10-03.
+- Added 🟢 to Lighthouse CI — development resumed, with commits and release v0.17.0 in December 2026.
+- Removed 🟢 from BenchBase — the last commit on the default branch dates from 2025-12-13 and turns one year old the day after this review.
+- Logstash now links to its GitHub repository rather than the product page, as the entry format prefers.
+- Aligned four names with their official spelling: OctoPerf, Grafana Cloud k6, Hyperfoil and BenchBase.
+
 ## 2026-11-22
 
 ### Removed
