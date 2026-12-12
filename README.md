@@ -116,6 +116,7 @@ Indicators: ⭐ Category reference · 🟢 Active · 🔵 Cloud-native · 🟠 C
 - [py-spy](https://github.com/benfred/py-spy) - ⭐🟢🚀 Sampling profiler for Python that attaches to running processes without code changes or restarts.
 - [pprof](https://github.com/google/pprof) - ⭐🟢 Profile visualization and analysis tool for the profile.proto format, standard across the Go ecosystem.
 - [JDK Mission Control](https://github.com/openjdk/jmc) - 🟢 Production-time JVM profiling and diagnostics suite for visualizing JDK Flight Recorder data.
+- [OpenTelemetry eBPF Profiler](https://github.com/open-telemetry/opentelemetry-ebpf-profiler) - 🟢🚀 Whole-system, multi-language continuous profiler for Linux that unwinds native and interpreted stacks without debug symbols, shipped as an OpenTelemetry Collector receiver (donated by Elastic).
 
 ### Alerting & Incident Response
 
@@ -178,6 +179,7 @@ Indicators: ⭐ Category reference · 🟢 Active · 🔵 Cloud-native · 🟠 C
 - [Coroot](https://github.com/coroot/coroot) - 🟢🔵 Open-source eBPF-powered observability with automated service map discovery.
 - [K8sGPT](https://github.com/k8sgpt-ai/k8sgpt) - 🟢🔵 CNCF sandbox tool scanning Kubernetes clusters and explaining detected issues in plain language through LLM backends.
 - [HolmesGPT](https://github.com/HolmesGPT/holmesgpt) - 🟢🔵 CNCF sandbox AI agent investigating alerts and performing root-cause analysis from observability data.
+- [Grafana MCP Server](https://github.com/grafana/mcp-grafana) - 🟢 Model Context Protocol server giving AI assistants access to a Grafana instance: dashboards, data source queries (Prometheus, Loki, and others), alerts, and incidents.
 
 ### SLO Management
 
@@ -267,6 +269,7 @@ Indicators: ⭐ Category reference · 🟢 Active · 🔵 Cloud-native · 🟠 C
 - [Unlighthouse](https://github.com/harlan-zw/unlighthouse) - 🟢 Site-wide Lighthouse scanning that crawls and audits every page of a site with a unified UI.
 - [DebugBear](https://www.debugbear.com/) - 🟠 Web performance monitoring with scheduled Lighthouse tests, Core Web Vitals tracking, and regression alerts.
 - [PageSpeed.ONE](https://pagespeed.one/en) - 🟠 Daily synthetic speed tests paired with historical CrUX field data for tracking Core Web Vitals trends.
+- [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) - 🟢 MCP server and CLI from the Chrome DevTools team letting coding agents drive a live Chrome instance to record performance traces, inspect network requests, and read console output.
 
 ### Service Virtualization and Mocking
 
@@ -291,6 +294,7 @@ Indicators: ⭐ Category reference · 🟢 Active · 🔵 Cloud-native · 🟠 C
 - [BenchBase (formerly OLTPBench)](https://github.com/cmu-db/benchbase) - Multi-DBMS benchmarking framework supporting TPC-C, TPC-H, and YCSB workloads.
 - [mysqlslap](https://dev.mysql.com/doc/refman/en/mysqlslap.html) - 🟢 MySQL built-in load emulation client for quick benchmarks.
 - [NoSQLBench](https://github.com/nosqlbench/nosqlbench) - 🟢 Extensible benchmarking suite for NoSQL databases with workload modeling for Cassandra, DynamoDB, and more.
+- [VectorDBBench](https://github.com/zilliztech/VectorDBBench) - 🟢 Benchmark tool for vector databases covering insertion, vector search, and filtered search on public embedding datasets, with clients for many engines. Maintained by Zilliz, the company behind Milvus.
 
 ### System & Infrastructure Benchmarking
 
@@ -298,6 +302,7 @@ Indicators: ⭐ Category reference · 🟢 Active · 🔵 Cloud-native · 🟠 C
 - [stress-ng](https://github.com/ColinIanKing/stress-ng) - 🟢🚀 System stress testing tool with 300+ methods covering CPU, memory, I/O, and network.
 - [Phoronix Test Suite](https://github.com/phoronix-test-suite/phoronix-test-suite) - 🟢 Comprehensive benchmarking platform with 500+ test profiles and result comparison.
 - [iperf3](https://github.com/esnet/iperf) - ⭐🟢🚀 Network bandwidth measurement tool for TCP/UDP throughput testing.
+- [kube-burner](https://github.com/kube-burner/kube-burner) - 🟢🔵 Kubernetes performance and scale test orchestrator creating, patching, and deleting resources at scale while collecting Prometheus metrics and latency measurements (CNCF sandbox).
 
 ### Chaos Engineering & Fault Injection
 
@@ -309,6 +314,7 @@ Indicators: ⭐ Category reference · 🟢 Active · 🔵 Cloud-native · 🟠 C
 - [Steadybit](https://steadybit.com/) - 🟠🔵 Enterprise reliability platform combining chaos engineering with resilience validation.
 - [AWS Fault Injection Service](https://aws.amazon.com/fis/) - 🟠🔵 Managed fault injection for AWS resources with native service integration.
 - [Azure Chaos Studio](https://azure.microsoft.com/en-us/products/chaos-studio/) - 🟠🔵 Managed fault injection for Azure resources with experiment orchestration and safety guardrails.
+- [Krkn](https://github.com/krkn-chaos/krkn) - 🟢🔵 Chaos and resiliency testing tool for Kubernetes, also known as Kraken, injecting pod, node, and network failures and checking cluster recovery (CNCF sandbox).
 
 ### Network Simulation & Traffic Shaping
 
@@ -331,6 +337,7 @@ Indicators: ⭐ Category reference · 🟢 Active · 🔵 Cloud-native · 🟠 C
 - [HdrHistogram](https://github.com/HdrHistogram/HdrHistogram) - 🚀 High Dynamic Range Histogram for accurate latency measurement capturing the full distribution. Feature-complete since 2024 and vendored by many load testing tools.
 - [Apache JMeter Dashboard](https://jmeter.apache.org/usermanual/generating-dashboard.html) - 🟢 Built-in HTML dashboard generating APDEX scores and response time distributions.
 - [Taurus Reporting](https://gettaurus.org/docs/Reporting/) - 🟢 Unified reporting across multiple load testing engines with BlazeMeter integration.
+- [Apache Otava](https://github.com/apache/otava) - 🟢 Change-point detection for performance test results stored in CSV, PostgreSQL, BigQuery, InfluxDB, or Graphite, flagging persistent regressions without fixed thresholds (Apache incubating, formerly Hunter).
 
 ### Managed Load Testing Platforms
 
