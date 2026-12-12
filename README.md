@@ -32,6 +32,7 @@
   - [HTTP Benchmarking & Micro-Benchmarking](#http-benchmarking--micro-benchmarking)
   - [API Testing & Contract Testing](#api-testing--contract-testing)
   - [gRPC & Protocol-Specific Testing](#grpc--protocol-specific-testing)
+  - [LLM Inference Benchmarking](#llm-inference-benchmarking)
   - [Browser & Frontend Performance](#browser--frontend-performance)
   - [Service Virtualization and Mocking](#service-virtualization-and-mocking)
   - [Synthetic Data Generation](#synthetic-data-generation)
@@ -248,6 +249,12 @@ Indicators: ⭐ Category reference · 🟢 Active · 🔵 Cloud-native · 🟠 C
 - [kafka-producer-perf-test / kafka-consumer-perf-test](https://kafka.apache.org/documentation/#basic_ops_producer_consumer_perf) - 🟢 Built-in Kafka benchmarking tools for producer and consumer throughput.
 - [RabbitMQ PerfTest](https://github.com/rabbitmq/rabbitmq-perf-test) - 🟢 Official RabbitMQ benchmarking tool for throughput and latency measurement.
 - [k6 WebSockets](https://grafana.com/docs/k6/latest/javascript-api/k6-websockets/) - 🟢🔵 Built-in k6 WebSocket support for testing real-time and bidirectional protocols.
+
+### LLM Inference Benchmarking
+
+- [GuideLLM](https://github.com/vllm-project/guidellm) - 🟢 Benchmarking tool from the vLLM project that sends synthetic or dataset-driven workloads to OpenAI-compatible servers and reports time to first token, inter-token latency, and throughput across rate sweeps.
+- [AIPerf](https://github.com/ai-dynamo/aiperf) - 🟢 NVIDIA's generative AI benchmarking client, successor to GenAI-Perf, with a multiprocess load generator measuring token-level latency and throughput of model servers.
+- [Inference Perf](https://github.com/kubernetes-sigs/inference-perf) - 🟢 Model-server-agnostic GenAI inference benchmark from the Kubernetes Serving working group, with constant, Poisson, and multi-stage load patterns, trace replay, and goodput measured against SLOs.
 
 ### Browser & Frontend Performance
 
