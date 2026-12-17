@@ -242,6 +242,7 @@ Indicators: ⭐ Category reference · 🟢 Active · 🔵 Cloud-native · 🟠 C
 - [Pact](https://github.com/pact-foundation) - 🟢 Contract testing framework ensuring provider-consumer compatibility for HTTP APIs and messaging.
 - [Bruno](https://github.com/usebruno/bruno) - ⭐🟢 Open-source API client storing collections as plain text files in Git repositories, with a CLI for CI runs.
 - [Schemathesis](https://github.com/schemathesis/schemathesis) - 🟢 Property-based API testing generating test cases from OpenAPI and GraphQL schemas to find crashes and spec violations.
+- [Keploy](https://github.com/keploy/keploy) - 🟢🔵🟠 Records live API calls with eBPF on Linux and replays them as regression tests, capturing database, queue and downstream HTTP calls as mocks so the replay runs without live dependencies.
 
 ### gRPC & Protocol-Specific Testing
 
